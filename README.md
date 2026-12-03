@@ -1,6 +1,6 @@
 # jideyang
 
-**Embodied AI & Robot Learning** · Zhejiang University
+**Embodied AI & Robot Learning** 
 
 I study how robots use visual observations and language instructions to perform manipulation tasks.
 
